@@ -1,4 +1,4 @@
-# Multi-Purpose AI (Python & C++)
+# ScratchableAI (Python & C++)
 
 An offline, self-learning multi-purpose AI built from scratch in Python and C++17 with zero external dependencies.
 
