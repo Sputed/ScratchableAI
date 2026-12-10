@@ -1,0 +1,15 @@
+# AI runtime data (keep your personal memory/notes local)
+ai_brain.txt
+ai_memory.txt
+ai_notes.txt
+
+# Compiled C++ binaries
+*.exe
+*.out
+MultiAI
+
+# Python & PyInstaller artifacts
+__pycache__/
+build/
+dist/
+*.spec
