@@ -22,4 +22,4 @@ g++ -std=c++17 -O2 multi_ai.cpp -o MultiAI
 ```
 
 ## Copyright
-Copyright (c) 2026 All rights reserved. No license is granted to copy, modify, or distribute this software without explicit permission.
+Copyright (c) 2026 All rights reserved. No license is granted to copy, modify, or distribute this software without explicit permission. © One Xavier C. Perlado
